@@ -1,0 +1,37 @@
+[
+  {
+    "label": "Lead investor",
+    "targetAmount": 1000000,
+    "committedAmount": 0,
+    "who": null,
+    "sortOrder": 1
+  },
+  {
+    "label": "Co-lead",
+    "targetAmount": 500000,
+    "committedAmount": 0,
+    "who": null,
+    "sortOrder": 2
+  },
+  {
+    "label": "Strategic",
+    "targetAmount": 250000,
+    "committedAmount": 0,
+    "who": null,
+    "sortOrder": 3
+  },
+  {
+    "label": "Operator angels",
+    "targetAmount": 200000,
+    "committedAmount": 0,
+    "who": null,
+    "sortOrder": 4
+  },
+  {
+    "label": "Accelerator / regional",
+    "targetAmount": 50000,
+    "committedAmount": 0,
+    "who": null,
+    "sortOrder": 5
+  }
+]

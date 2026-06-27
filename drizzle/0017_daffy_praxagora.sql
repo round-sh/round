@@ -1,0 +1,1 @@
+ALTER TABLE `x_posts` ADD `reasons` text;

@@ -1,0 +1,1 @@
+ALTER TABLE `x_tracked_topics` ADD `source` text DEFAULT 'manual' NOT NULL;

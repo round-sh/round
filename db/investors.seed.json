@@ -1,0 +1,242 @@
+[
+  {
+    "name": "Y Combinator",
+    "type": "Accelerator",
+    "hq": "Mountain View, CA",
+    "stage": "Pre-seed (accelerator)",
+    "checkSize": "$500K standard deal",
+    "website": "https://ycombinator.com",
+    "xHandle": "ycombinator",
+    "about": "Cohort-based startup accelerator running batch programs twice a year."
+  },
+  {
+    "name": "Techstars",
+    "type": "Accelerator",
+    "hq": "Boulder, CO",
+    "stage": "Pre-seed (accelerator)",
+    "checkSize": "~$120K",
+    "website": "https://techstars.com",
+    "xHandle": "techstars",
+    "about": "Global network of mentorship-driven accelerator programs."
+  },
+  {
+    "name": "500 Global",
+    "type": "Accelerator",
+    "hq": "San Francisco, CA",
+    "stage": "Pre-seed / Seed",
+    "checkSize": "$150K+",
+    "website": "https://500.co",
+    "xHandle": "500GlobalVC",
+    "about": "Early-stage venture firm and accelerator investing across global markets."
+  },
+  {
+    "name": "Antler",
+    "type": "Accelerator",
+    "hq": "Singapore (global)",
+    "stage": "Pre-seed (day-zero)",
+    "checkSize": "Varies by region",
+    "website": "https://antler.co",
+    "xHandle": "antlerglobal",
+    "about": "Day-zero investor backing founders from team formation onward."
+  },
+  {
+    "name": "Pear VC",
+    "type": "Fund",
+    "hq": "Menlo Park, CA",
+    "stage": "Pre-seed / Seed",
+    "checkSize": "Varies",
+    "website": "https://pear.vc",
+    "xHandle": "PearVC",
+    "about": "Seed-stage firm partnering with founders at the earliest stages."
+  },
+  {
+    "name": "First Round Capital",
+    "type": "Fund",
+    "hq": "San Francisco, CA",
+    "stage": "Seed",
+    "checkSize": "Varies",
+    "website": "https://firstround.com",
+    "xHandle": "firstround",
+    "about": "Seed-stage venture firm focused on a founder community model."
+  },
+  {
+    "name": "Initialized Capital",
+    "type": "Fund",
+    "hq": "San Francisco, CA",
+    "stage": "Seed",
+    "checkSize": "Varies",
+    "website": "https://initialized.com",
+    "xHandle": "initialized",
+    "about": "Seed-stage firm investing in early technology companies."
+  },
+  {
+    "name": "Uncork Capital",
+    "type": "Fund",
+    "hq": "San Francisco, CA",
+    "stage": "Seed",
+    "checkSize": "Varies",
+    "website": "https://uncorkcapital.com",
+    "xHandle": "uncorkcap",
+    "about": "Seed-stage venture firm backing early-stage startups."
+  },
+  {
+    "name": "SV Angel",
+    "type": "Fund",
+    "hq": "San Francisco, CA",
+    "stage": "Seed",
+    "checkSize": "Varies",
+    "website": "https://svangel.com",
+    "xHandle": "svangel",
+    "about": "Seed fund providing capital and network help to early companies."
+  },
+  {
+    "name": "Felicis",
+    "type": "Fund",
+    "hq": "San Francisco, CA",
+    "stage": "Seed / Series A",
+    "checkSize": "Varies",
+    "website": "https://felicis.com",
+    "xHandle": "felicis",
+    "about": "Multistage venture firm investing from seed through growth."
+  },
+  {
+    "name": "Craft Ventures",
+    "type": "Fund",
+    "hq": "San Francisco, CA",
+    "stage": "Seed / Series A",
+    "checkSize": "Varies",
+    "website": "https://craftventures.com",
+    "xHandle": "craft_ventures",
+    "about": "Early- and growth-stage firm investing in software businesses."
+  },
+  {
+    "name": "Accel",
+    "type": "Fund",
+    "hq": "Palo Alto, CA",
+    "stage": "Multistage",
+    "checkSize": "Varies",
+    "website": "https://accel.com",
+    "xHandle": "accel",
+    "about": "Multistage venture firm investing from early to growth stage."
+  },
+  {
+    "name": "Andreessen Horowitz (a16z)",
+    "type": "Fund",
+    "hq": "Menlo Park, CA",
+    "stage": "Multistage",
+    "checkSize": "Varies",
+    "website": "https://a16z.com",
+    "xHandle": "a16z",
+    "about": "Multistage venture firm investing across technology sectors."
+  },
+  {
+    "name": "Sequoia Capital",
+    "type": "Fund",
+    "hq": "Menlo Park, CA",
+    "stage": "Multistage",
+    "checkSize": "Varies",
+    "website": "https://sequoiacap.com",
+    "xHandle": "sequoia",
+    "about": "Multistage venture firm partnering with founders from seed onward."
+  },
+  {
+    "name": "Greylock",
+    "type": "Fund",
+    "hq": "Menlo Park, CA",
+    "stage": "Seed / Series A",
+    "checkSize": "Varies",
+    "website": "https://greylock.com",
+    "xHandle": "greylockvc",
+    "about": "Early-stage-focused venture firm backing technology founders."
+  },
+  {
+    "name": "Lightspeed Venture Partners",
+    "type": "Fund",
+    "hq": "Menlo Park, CA",
+    "stage": "Multistage",
+    "checkSize": "Varies",
+    "website": "https://lsvp.com",
+    "xHandle": "lightspeedvp",
+    "about": "Multistage venture firm investing across enterprise and consumer."
+  },
+  {
+    "name": "Index Ventures",
+    "type": "Fund",
+    "hq": "San Francisco, CA / London",
+    "stage": "Multistage",
+    "checkSize": "Varies",
+    "website": "https://indexventures.com",
+    "xHandle": "indexventures",
+    "about": "Multistage venture firm investing in Europe and the US."
+  },
+  {
+    "name": "General Catalyst",
+    "type": "Fund",
+    "hq": "Cambridge, MA",
+    "stage": "Multistage",
+    "checkSize": "Varies",
+    "website": "https://generalcatalyst.com",
+    "xHandle": "gcvp",
+    "about": "Multistage venture firm investing from seed through growth."
+  },
+  {
+    "name": "Founders Fund",
+    "type": "Fund",
+    "hq": "San Francisco, CA",
+    "stage": "Multistage",
+    "checkSize": "Varies",
+    "website": "https://foundersfund.com",
+    "xHandle": "foundersfund",
+    "about": "Venture firm investing across stages in technology companies."
+  },
+  {
+    "name": "Khosla Ventures",
+    "type": "Fund",
+    "hq": "Menlo Park, CA",
+    "stage": "Multistage",
+    "checkSize": "Varies",
+    "website": "https://khoslaventures.com",
+    "xHandle": "khoslaventures",
+    "about": "Venture firm investing in early- and growth-stage companies."
+  },
+  {
+    "name": "Bessemer Venture Partners",
+    "type": "Fund",
+    "hq": "San Francisco, CA",
+    "stage": "Multistage",
+    "checkSize": "Varies",
+    "website": "https://bvp.com",
+    "xHandle": "bessemervp",
+    "about": "Multistage venture firm investing across technology sectors."
+  },
+  {
+    "name": "Bain Capital Ventures",
+    "type": "Fund",
+    "hq": "San Francisco, CA",
+    "stage": "Multistage",
+    "checkSize": "Varies",
+    "website": "https://baincapitalventures.com",
+    "xHandle": "baincapvc",
+    "about": "Venture arm investing from seed through growth in software."
+  },
+  {
+    "name": "New Enterprise Associates (NEA)",
+    "type": "Fund",
+    "hq": "Menlo Park, CA",
+    "stage": "Multistage",
+    "checkSize": "Varies",
+    "website": "https://nea.com",
+    "xHandle": "nea",
+    "about": "Multistage venture firm investing in technology and healthcare."
+  },
+  {
+    "name": "GV (Google Ventures)",
+    "type": "Strategic / CVC",
+    "hq": "Mountain View, CA",
+    "stage": "Multistage",
+    "checkSize": "Varies",
+    "website": "https://gv.com",
+    "xHandle": "GVteam",
+    "about": "Corporate venture firm investing across stages and sectors."
+  }
+]

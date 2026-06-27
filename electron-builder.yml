@@ -1,0 +1,43 @@
+appId: sh.round.app
+productName: round
+directories:
+  output: release
+  buildResources: build
+
+# The Electron main/preload (compiled JS) ship in the asar; the Next standalone
+# server, migrations, and seed assets ship as unpacked resources the main
+# process spawns/reads at runtime.
+files:
+  - dist-electron/**/*
+  - package.json
+
+extraResources:
+  - from: .next/standalone
+    to: app/.next/standalone
+  - from: .next/static
+    to: app/.next/static
+  - from: public
+    to: app/public
+  - from: drizzle
+    to: app/drizzle
+  - from: db
+    to: app/db
+  - from: assets/workspace-template
+    to: app/assets/workspace-template
+
+# better-sqlite3 is native: electron-builder rebuilds it against the Electron
+# ABI on install. The spawned standalone server runs via ELECTRON_RUN_AS_NODE,
+# so it must load the Electron-ABI build.
+npmRebuild: true
+
+mac:
+  category: public.app-category.business
+  target:
+    - dmg
+    - zip
+win:
+  target:
+    - nsis
+linux:
+  target:
+    - AppImage

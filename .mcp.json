@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "exa-websets": {
+      "type": "http",
+      "url": "https://websetsmcp.exa.ai/mcp",
+      "headers": {
+        "Authorization": "Bearer ${EXA_API_KEY}"
+      }
+    },
+    "exa-search": {
+      "type": "http",
+      "url": "https://mcp.exa.ai/mcp?tools=web_search_advanced_exa,deep_search_exa",
+      "headers": {
+        "x-api-key": "${EXA_API_KEY}"
+      }
+    }
+  }
+}

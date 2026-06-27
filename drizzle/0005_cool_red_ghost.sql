@@ -1,0 +1,1 @@
+ALTER TABLE `investors` ADD `x_handle` text;

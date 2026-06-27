@@ -1,0 +1,1 @@
+ALTER TABLE `investors` ADD `starred` integer DEFAULT false NOT NULL;

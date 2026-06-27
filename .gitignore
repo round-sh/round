@@ -1,0 +1,67 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# dependencies
+/node_modules
+/.pnp
+.pnp.js
+
+# testing
+/coverage
+
+# next.js
+/.next/
+/out/
+
+# production
+/build
+
+# electron desktop shell
+/dist-electron/
+/release/
+
+# misc
+.DS_Store
+*.pem
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# local env files
+.env*.local
+.env
+
+# vercel
+.vercel
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+
+# local sqlite database
+local.db
+local.db-*
+*.sqlite
+*.sqlite3
+
+# named fundraise workspaces (sensitive — never commit)
+/workspaces/
+
+# local-only source spreadsheets / private models
+/examples/
+*.xlsx
+
+# private seed snapshots (real investor list / round sources — never commit).
+# The repo ships db/*.seed.json (generic public sample); these *.local.json
+# overrides are preferred by the loader when present, for our own re-seeding.
+/db/*.local.json
+
+# local agent / harness state
+/.claude/
+
+# editor-personal config (Cursor) — skills duplicate assets/workspace-template
+/.cursor/
+
+# monaco editor assets (copied from node_modules at build time)
+/public/monaco/

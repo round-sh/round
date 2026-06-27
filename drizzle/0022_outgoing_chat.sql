@@ -1,0 +1,1 @@
+ALTER TABLE `investors` ADD `feed_fetched_at` text;

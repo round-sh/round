@@ -1,0 +1,273 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-inter);
+  --font-mono: var(--font-geist-mono);
+  --font-heading: var(--font-cal-sans), var(--font-inter);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar: var(--sidebar);
+  --color-chart-5: var(--chart-5);
+  --color-chart-4: var(--chart-4);
+  --color-chart-3: var(--chart-3);
+  --color-chart-2: var(--chart-2);
+  --color-chart-1: var(--chart-1);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+  --radius-3xl: calc(var(--radius) * 2.2);
+  --radius-4xl: calc(var(--radius) * 2.6);
+
+  /* Brand "olive" scale — primary palette (desaturated yellow-green). */
+  --color-olive-50: #f6f7ec;
+  --color-olive-100: #eaedce;
+  --color-olive-200: #d6dca0;
+  --color-olive-300: #bcc66f;
+  --color-olive-400: #a3b049;
+  --color-olive-500: #84953a;
+  --color-olive-600: #67762d;
+  --color-olive-700: #4d5320;
+  --color-olive-800: #3c4019;
+  --color-olive-900: #333716;
+  --color-olive-950: #1b1e0a;
+}
+
+:root {
+  /* Brand palette: #F7F7F4 surface, #F2F1ED paper, #26251E ink. Chromatic
+     tokens default to Tailwind lime; html[data-accent=…] blocks below swap
+     them. Sidebar + chart tokens derive from --primary/--accent so every
+     accent block only has to override four tokens. */
+  --background: #f7f7f4;
+  --foreground: #26251e;
+  --card: #f2f1ed;
+  --card-foreground: #26251e;
+  --popover: #f2f1ed;
+  --popover-foreground: #26251e;
+  --primary: #65a30d;
+  --primary-foreground: #26251e;
+  --secondary: #f2f1ed;
+  --secondary-foreground: #26251e;
+  --muted: #f2f1ed;
+  --muted-foreground: #75736a;
+  --accent: #a3e635;
+  --accent-foreground: #26251e;
+  --destructive: oklch(0.577 0.245 27.325);
+  --border: #e4e2da;
+  --input: #e4e2da;
+  --ring: #65a30d;
+  --chart-1: var(--primary);
+  --chart-2: color-mix(in oklab, var(--primary) 50%, var(--accent));
+  --chart-3: var(--accent);
+  --chart-4: #c9c7bc;
+  --chart-5: #75736a;
+  --radius: 0.75rem;
+  --sidebar: #f2f1ed;
+  --sidebar-foreground: #26251e;
+  --sidebar-primary: var(--primary);
+  --sidebar-primary-foreground: var(--primary-foreground);
+  --sidebar-accent: color-mix(in oklab, var(--primary) 12%, var(--sidebar));
+  --sidebar-accent-foreground: var(--foreground);
+  --sidebar-border: #e4e2da;
+  --sidebar-ring: var(--ring);
+
+  /* Motion tokens — keep in sync with lib/motion/tokens.ts so CSS-driven
+     micro-states (press, hover, focus) match motion-library orchestration. */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in: cubic-bezier(0.4, 0, 1, 1);
+  --ease-in-out: cubic-bezier(0.4, 0, 0.2, 1);
+  --duration-fast: 150ms;
+  --duration-base: 220ms;
+  --duration-slow: 300ms;
+}
+
+.dark {
+  /* Dark surfaces use the Tailwind Neutral scale (not the olive ink ramp) so
+     the chrome stays accent-agnostic; only the chromatic tokens below carry
+     the picked accent. Sidebar/chart tokens inherit the :root var()
+     indirections and resolve against these. */
+  --background: #0a0a0a;
+  --foreground: #fafafa;
+  --card: #171717;
+  --card-foreground: #fafafa;
+  --popover: #171717;
+  --popover-foreground: #fafafa;
+  --primary: #84cc16;
+  --primary-foreground: #0a0a0a;
+  --secondary: #262626;
+  --secondary-foreground: #fafafa;
+  --muted: #262626;
+  --muted-foreground: #a3a3a3;
+  --accent: #a3e635;
+  --accent-foreground: #0a0a0a;
+  --destructive: oklch(0.704 0.191 22.216);
+  --border: oklch(1 0 0 / 10%);
+  --input: oklch(1 0 0 / 15%);
+  --ring: #84cc16;
+  --chart-4: #d4d4d4;
+  --chart-5: #a3a3a3;
+  --sidebar: #171717;
+  --sidebar-foreground: #fafafa;
+  --sidebar-border: oklch(1 0 0 / 10%);
+}
+
+/* Accent overrides — selected via the header picker, persisted in
+   localStorage, applied as data-accent on <html> before first paint.
+   Lime is the default and needs no block. Shade rule: light primary = 600,
+   dark primary = 500, accent = 400, ring = primary. Literal hex on purpose:
+   Tailwind v4 prunes unused palette variables from the output.
+   IMPORTANT: html[data-accent] (0,1,1) outspecifies .dark (0,1,0), so the
+   light and dark blocks must always override the same token set. */
+html[data-accent="green"] { --primary: #16a34a; --primary-foreground: #f7f7f4; --accent: #4ade80; --ring: #16a34a; }
+html.dark[data-accent="green"] { --primary: #22c55e; --primary-foreground: #0a0a0a; --accent: #4ade80; --ring: #22c55e; }
+html[data-accent="emerald"] { --primary: #059669; --primary-foreground: #f7f7f4; --accent: #34d399; --ring: #059669; }
+html.dark[data-accent="emerald"] { --primary: #10b981; --primary-foreground: #0a0a0a; --accent: #34d399; --ring: #10b981; }
+html[data-accent="teal"] { --primary: #0d9488; --primary-foreground: #f7f7f4; --accent: #2dd4bf; --ring: #0d9488; }
+html.dark[data-accent="teal"] { --primary: #14b8a6; --primary-foreground: #0a0a0a; --accent: #2dd4bf; --ring: #14b8a6; }
+html[data-accent="blue"] { --primary: #2563eb; --primary-foreground: #f7f7f4; --accent: #60a5fa; --ring: #2563eb; }
+html.dark[data-accent="blue"] { --primary: #3b82f6; --primary-foreground: #fafafa; --accent: #60a5fa; --ring: #3b82f6; }
+html[data-accent="violet"] { --primary: #7c3aed; --primary-foreground: #f7f7f4; --accent: #a78bfa; --ring: #7c3aed; }
+html.dark[data-accent="violet"] { --primary: #8b5cf6; --primary-foreground: #fafafa; --accent: #a78bfa; --ring: #8b5cf6; }
+html[data-accent="orange"] { --primary: #ea580c; --primary-foreground: #f7f7f4; --accent: #fb923c; --ring: #ea580c; }
+html.dark[data-accent="orange"] { --primary: #f97316; --primary-foreground: #0a0a0a; --accent: #fb923c; --ring: #f97316; }
+html[data-accent="rose"] { --primary: #e11d48; --primary-foreground: #f7f7f4; --accent: #fb7185; --ring: #e11d48; }
+html.dark[data-accent="rose"] { --primary: #f43f5e; --primary-foreground: #fafafa; --accent: #fb7185; --ring: #f43f5e; }
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+    /* Inter alternates (single-storey a, open digits); fonts without these
+       features ignore them. */
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+  html {
+    @apply font-sans;
+  }
+  /* Tailwind v4 dropped the pointer cursor on buttons; restore it for
+     everything clickable. Disabled states keep the default arrow. */
+  button:not(:disabled),
+  [role="button"]:not([aria-disabled="true"]),
+  [role="menuitem"]:not([data-disabled]),
+  [role="option"]:not([data-disabled]),
+  [role="tab"]:not(:disabled),
+  a[href],
+  label[for],
+  select:not(:disabled),
+  summary,
+  input[type="checkbox"]:not(:disabled),
+  input[type="radio"]:not(:disabled) {
+    cursor: pointer;
+  }
+}
+
+/* Respect the OS "reduce motion" preference everywhere. Motion components honor
+   this via MotionConfig reducedMotion="user"; this collapses CSS transitions
+   and tw-animate-css keyframes too, so nothing slides, scales, or bounces. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  ::before,
+  ::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Completion confirm — a quick pop on the checkbox the instant a task is checked
+   off, before its row animates out. Reduced-motion is handled by the media query
+   above. */
+@keyframes check-pop {
+  0% {
+    transform: scale(1);
+  }
+  45% {
+    transform: scale(1.18);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+[data-completing] svg {
+  animation: check-pop 160ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Inline status change confirmation — the status pill does a single spring
+   scale (1 → 1.04 → 1) with an opacity settle, signaling "stage applied".
+   Triggered via motion-safe: so reduce-motion skips it. */
+@keyframes status-flash {
+  0% {
+    transform: scale(1);
+    opacity: 0.6;
+  }
+  45% {
+    transform: scale(1.04);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+/* Citation jump confirmation — when a founder clicks a [n] citation in the
+   signals digest, the source row it scrolls to flashes a brief accent ring so
+   the eye lands on the right item. Reduced-motion is handled by the media query
+   above (animation collapses to ~0ms, so the ring just doesn't linger). */
+@keyframes signal-flash {
+  0% {
+    box-shadow: 0 0 0 0 color-mix(in srgb, var(--primary) 0%, transparent);
+  }
+  30% {
+    box-shadow: 0 0 0 2px color-mix(in srgb, var(--primary) 45%, transparent);
+  }
+  100% {
+    box-shadow: 0 0 0 0 color-mix(in srgb, var(--primary) 0%, transparent);
+  }
+}
+.signal-flash {
+  animation: signal-flash 900ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Burn-down reveal — the runway area wipes in left-to-right on mount, so the
+   chart reads as "drawing the runway" rather than appearing fully formed. Used
+   via motion-safe: so the OS reduce-motion setting skips it (no clip animation). */
+@keyframes uof-reveal {
+  from {
+    clip-path: inset(0 100% 0 0);
+  }
+  to {
+    clip-path: inset(0 0 0 0);
+  }
+}
